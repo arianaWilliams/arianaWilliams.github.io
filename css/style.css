@@ -58,10 +58,18 @@ body {
 @media (max-width: 600px) {
   .container {
     width: 100%;
+    height: auto;
     margin-right: 0;
+  }
+  .container img {
+    height: auto;
   }
   .thought-bubble {
     left: 10%;
+  }
+  .thought-bubble img {
+    max-width: 85vw;
+    height: auto;
   }
   .word {
     font-size: 60%;
@@ -69,6 +77,41 @@ body {
     top: 50%;
     transform: translate(-50%, -50%);
     text-align: center;
+  }
+  /* Project cards: stack vertically, no 3D fan on phones */
+  #card-stack {
+    flex-direction: column;
+  }
+  .card {
+    transform: none;
+    width: 90%;
+    max-width: 22rem;
+    margin-bottom: 1.5rem;
+  }
+  .card:hover {
+    transform: none;
+  }
+  .card:hover ~ .card {
+    transform: none;
+  }
+  /* Contact page: stack the form and social boxes */
+  .flex-container {
+    flex-direction: column;
+  }
+  #contact-form,
+  #social-media {
+    width: 100%;
+  }
+  #social-media {
+    height: auto;
+  }
+  #right_box {
+    padding-right: 0;
+  }
+  #github,
+  #linkedin {
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
@@ -89,9 +132,6 @@ body {
   }
 }
 
-.thought-bubble {
-  left: -520px;
-}
 #left_box {
   display: flex;
   flex-wrap: wrap;
