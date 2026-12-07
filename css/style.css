@@ -352,13 +352,14 @@ a {
   .thought-bubble {
     left: 10%;
     top: -30px;
+    width: 85vw;
   }
   .thought-bubble img {
-    width: 80vw;
+    width: 100%;
     height: auto;
   }
   .word {
-    font-size: 4.5vw;
+    font-size: 3vw;
     left: 50%;
     top: 50%;
     transform: translate(-50%, -50%);
