@@ -95,8 +95,8 @@ body {
   font-size: 26px;
   color: rebeccapurple;
   position: absolute;
-  top: 22%;
-  left: 37%;
+  top: 26%;
+  left: 36%;
   transform: translate(-50%, -50%);
   text-align: center;
   line-height: 1.35;
@@ -360,8 +360,8 @@ a {
   }
   .word {
     font-size: 3vw;
-    left: 50%;
-    top: 50%;
+    left: 36%;
+    top: 26%;
     transform: translate(-50%, -50%);
     text-align: center;
   }
