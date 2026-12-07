@@ -19,7 +19,7 @@ body {
 .thought-bubble {
   position: absolute;
   top: -100px;
-  left: -450px;
+  left: -520px;
   padding: 10px;
   object-fit: cover;
   animation: bubble-animation 5s ease-in-out infinite;
@@ -90,7 +90,7 @@ body {
 }
 
 .thought-bubble {
-  left: -450px;
+  left: -520px;
 }
 #left_box {
   display: flex;
@@ -113,12 +113,14 @@ body {
   margin: 0 auto;
 }
 .word {
-  font-size: 20px;
+  font-size: 26px;
   color: rebeccapurple;
   position: absolute;
-  top: 25%;
-  left: 35%;
+  top: 22%;
+  left: 37%;
   transform: translate(-50%, -50%);
+  text-align: center;
+  line-height: 1.35;
 }
 .flex-container {
   margin-top: 3.5%;
